@@ -1,0 +1,27 @@
+Video URL:
+https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/edb102b22a45be55/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/edb102b22a45be55/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Full]): https://user-images.dizzyhost.tech/subtitles/a0f8f424b7c2c5f44d5d19f1f4f6780d.srt
+  - spa (Castilian [Full]): https://user-images.dizzyhost.tech/subtitles/a08278a9dc293c99e4fc568a9791ae9f.srt
+  - spa (Spanish [Full]): https://user-images.dizzyhost.tech/subtitles/e607781d003b77a58af9299273435bcb.srt
+  - fre (French [Full]): https://user-images.dizzyhost.tech/subtitles/959fee36ff9697fe07c759bec0f1387d.srt
+  - por (Portuguese [Full]): https://user-images.dizzyhost.tech/subtitles/2b94a8fe5597f42c89e09dbf8b43b7ce.srt
+  - pol (Polish [Full]): https://user-images.dizzyhost.tech/subtitles/a610d5d5471047e7492dc724d6e7085b.srt
+  - tur (Turkish [Full]): https://user-images.dizzyhost.tech/subtitles/8140ae61d9ee1b05b6619ae25722cf15.srt
+  - fin (Finnish [Full]): https://user-images.dizzyhost.tech/subtitles/c17fae36a8031226bfd4c6d00b34f7fc.srt
+  - dut (Dutch [Full]): https://user-images.dizzyhost.tech/subtitles/f81d9ae992b3b022649863449f890dee.srt
+  - rus (Russian [Full]): https://user-images.dizzyhost.tech/subtitles/ca973f27a6cd68898013d640e27d8e3f.srt
+  - gre (Greek [Full]): https://user-images.dizzyhost.tech/subtitles/69b6a0023190e52a146031921f9c18d7.srt
+  - heb (Hebrew [Full]): https://user-images.dizzyhost.tech/subtitles/9b22f7f356d1427d199abe411a4e8eef.srt
+  - ara (Arabic [Full]): https://user-images.dizzyhost.tech/subtitles/71699dc383197cfc9f8491ca38f5a50e.srt
+  - rum (Romanian [Full]): https://user-images.dizzyhost.tech/subtitles/1fc83b183cc45afe57620cae60f773db.srt
+  - ind (Indonesian [Full]): https://user-images.dizzyhost.tech/subtitles/d713d5f73098ec96aa5f83dd13afbf9c.srt
+  - tha (Thai [Full]): https://user-images.dizzyhost.tech/subtitles/38a15cde59bc8f04ede2b35fe2544e35.srt
+  - kor (Korean [Full]): https://user-images.dizzyhost.tech/subtitles/b84e5ef286f2c7050b7bbf0ff96a7175.srt
+  - chi (Chinese (Simplified) [Full]): https://user-images.dizzyhost.tech/subtitles/1c52289bfa270946a58aebebda8c2e3d.srt
+  - chi (Chinese (Traditional) [Full]): https://user-images.dizzyhost.tech/subtitles/da3befccff505b4a1a7ed46db7dfcb48.srt
+  - jpn (Japanese [SDH]): https://user-images.dizzyhost.tech/subtitles/5bb712b2e88d6eb1f3618f343237e705.srt
